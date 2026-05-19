@@ -1,0 +1,54 @@
+{
+    "settings": {
+        "name": "Floyd-Steinberg",
+        "id": "floyd",
+        "mode": "diffusion",
+        "size": 1,
+        "matrix": [[0, 0, 0], [0, 0, 0.4375], [0.1875, 0.3125, 0.0625]],
+        "activation": "return contrast*x+brightness",
+        "quantization": "return [Math.round(c[0]*(l_r-1))/(l_r-1), Math.round(c[1]*(l_g-1))/(l_g-1), Math.round(c[2]*(l_b-1))/(l_b-1)]"
+    },
+
+    "sliders": [
+        {
+            "name": "contrast",
+            "min": 0,
+            "max": 2,
+            "step": 0.01,
+            "default": 1,
+            "alias": "Contrast"
+        },
+        {
+            "name": "brightness",
+            "min": -1,
+            "max": 1,
+            "step": 0.01,
+            "default": 0,
+            "alias": "Brightness"
+        },
+        {
+            "name": "l_r",
+            "min": 2,
+            "max": 64,
+            "step": 1,
+            "default": 2,
+            "alias": "Red Levels"
+        },
+        {
+            "name": "l_g",
+            "min": 2,
+            "max": 64,
+            "step": 1,
+            "default": 2,
+            "alias": "Green Levels"
+        },
+        {
+            "name": "l_b",
+            "min": 2,
+            "max": 64,
+            "step": 1,
+            "default": 2,
+            "alias": "Blue Levels"
+        }
+    ]
+}
